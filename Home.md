@@ -7,4 +7,4 @@ Welcome to the msbwt wiki!
 
 ### Other topics
 
-1. Forthcoming
+1. [Converting to msbwt's RLE format](https://github.com/holtjma/msbwt/wiki/Converting-to-msbwt's-RLE-format) - an overview of converting externally generated MSBWTs to our RLE format
