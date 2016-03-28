@@ -4,7 +4,7 @@ Once a MSBWT has been constructed, the primary use case is to query the structur
 
 ## Loading the MSBWT
 
-Assuming a MSBWT has already been created, we need only the path to the MSBWT directory to load the structure.  Note, the first time you load the MSBWT, it will generate several files corresponding to the FM-index data structure and save them in the MSBWT directory.  As a result, it may take longer to load for the first time.  Below we import the MSBWT package into python and then load our MSBWT.
+Assuming a MSBWT has already been created, we need only the path to the MSBWT directory to load the structure.  Note, the first time you load the MSBWT, it will generate several files corresponding to the FM-index data structure and save them in the MSBWT directory.  As a result, it may take longer to load for the first time.  Below we import the _msbwt_ package into python and then load our MSBWT.
 
     from MUSCython import MultiStringBWTCython as MSBWT
     msbwt = MSBWT.loadBWT('/path/to/my/BWT')
