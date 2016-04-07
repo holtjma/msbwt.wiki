@@ -16,7 +16,7 @@ If for some reason, you do not have admin privileges on your machine, then using
 
     pip install --user msbwt
 
-Run the following command to see if the _msbwt_ command line tool is accessible:
+Run the following command to verify the _msbwt_ command line interface is accessible:
 
     msbwt -h
 
