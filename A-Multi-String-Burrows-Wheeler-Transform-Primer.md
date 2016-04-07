@@ -16,3 +16,9 @@ Given a sequencing dataset, we treat each read as a string in a string collectio
 2. Compression - once encoded in a MSBWT, run-length encoding can be used to reduce the size of the MSBWT; compressing the MSBWT does not interfere with query capabilities (in practice, compression actually tends to speed up the search speeds)
 3. Arbitrary pattern searches - after building the MSBWT and FM-index, **any pattern of any length** can be searched for; in other words, the MSBWT and FM-index are not fixed to a particular pattern length as some other _k_-mer based methods are
 4. Read extraction - given the results from a particular pattern search, the MSBWT can be used to retrieve all reads that contain that particular pattern; this enables many different types of tools centered around direct access to sequencing data 
+
+Additionally, here is a list of published applications of the MSBWT to bioinformatics:
+
+1. _De novo_ assembly - using _k_-mer frequencies from an FM-index to build a graphical representation of the data and then assemble it into longer contigs ([Simpson and Durbin, 2010](https://bioinformatics.oxfordjournals.org/content/26/12/i367.full))
+1. Splice junction detection - by comparing the _k_-mer frequencies in a DNA dataset v. an RNA datasets, one can identify candidate _k_-mer patterns that might be indicative of splice junctions ([Cox et al, 2012](http://link.springer.com/chapter/10.1007/978-3-642-33122-0_17))
+1. Short-read correction - using the MSBWT _k_-mer frequencies to correct errors in DNA-seq ([Greenstein, Holt, and McMillan, 2015](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7359662&tag=1))
