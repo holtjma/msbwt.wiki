@@ -3,7 +3,7 @@ Welcome to the msbwt wiki!
 ### Getting Started
 
 1. [Installation of _msbwt_](https://github.com/holtjma/msbwt/wiki/Installation) - an overview of the basic steps for installing the _msbwt_ command line interface and Python API
-1. [Constructing the MSBWT](https://github.com/holtjma/msbwt/wiki/Constructing-the-MSBWT) - an overview of the commands for building a MSBWT
+1. [Constructing the MSBWT](https://github.com/holtjma/msbwt/wiki/Constructing-the-MSBWT) - an overview of the command line instructions for building a MSBWT
 2. [Queries with the Python API](https://github.com/holtjma/msbwt/wiki/Queries-with-the-Python-API) - an overview of the basic Python commands for MSBWT queries
 
 ### Other topics
