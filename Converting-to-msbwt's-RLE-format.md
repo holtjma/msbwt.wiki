@@ -26,6 +26,6 @@ The tool has two main differences from the _msbwt_ package.  First, it's alphabe
     gunzip -c reads.fq.gz | awk 'NR % 4 == 2' | sort | gzip > reads.sorted.txt.gz
     gunzip -c reads.sorted.txt.gz | tr NT TN | ropebwt2 -LR | tr NT TN | msbwt convert /path/to/output/msbwt
 
-The first line reads a FASTQ file, pulls out just the sequences for each read, sorts them, and then recompresses the output.  The intermediate file is compressed and contains all sequences in order with one sequence per line.  The second command swaps the 'N' and 'T' symbols, uses _ropebwt2_ for the MSBWT calculation, swaps the 'N' and 'T' symbols back, and then passes that string to our _msbwt convert_ function.  If an intermediate file is unnecessary, then these two lines can obviously be combined into one command:
+The first line reads a FASTQ file, pulls out just the sequences for each read, sorts them, and then recompresses the output.  The intermediate file is compressed and contains all sequences in order with one sequence per line.  The second command swaps the 'N' and 'T' symbols, uses _ropebwt2_ for the MSBWT calculation, swaps the 'N' and 'T' symbols back, and then passes that string to our _msbwt convert_ function.  If an intermediate file is unnecessary, then these two lines can be combined into one command:
 
     gunzip -c reads.fq.gz | awk 'NR % 4 == 2' | sort | tr NT TN | ropebwt2 -LR | tr NT TN | msbwt convert /path/to/output/msbwt
