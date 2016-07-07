@@ -2,7 +2,7 @@
 
 The Run-Length Encoded (RLE) format is primarily for reducing the disk space required to store the MSBWT.  Additionally, it has the side effect of reducing computation as well, especially in high coverage genomic datasets.  Some of our construction algorithms automatically build the BWT directly into this compressed format, typically by using the '-c' option from the command line.
 
-However, there are many other tools for constructing the MSBWT that are not a part of this package.  We provide access to a "convert" script that will take as input a MSBWT string and save it into the RLE format we use.  For example, the MSBWT of the string "ACAT$" is "T$CAA", so the following command will covert that string to the RLE format we use and store it on disk:
+However, there are many other tools for constructing the MSBWT that are not a part of this package.  We provide access to a "convert" script that will take as input a MSBWT string and save it into the RLE format we use.  For example, the MSBWT of the string "ACAT$" is "T$CAA", so the following command will convert that string to the RLE format we use and store it on disk:
 
     echo -e "T\$CAA" | msbwt convert /path/to/output/msbwt
 
