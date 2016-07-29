@@ -1,3 +1,4 @@
+This page contains part of the pydoc output generated for the BasicBWT class.
 
     CLASSES
     __builtin__.object
