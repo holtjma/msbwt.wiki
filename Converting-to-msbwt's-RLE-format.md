@@ -17,7 +17,7 @@ We note that this tool does not perform any sanity checks on the input given to 
 
 ## Meeting specifications example
 
-We now discuss an example of how to meet this specifications using another MSBWT creation tool called _ropebwt2_.  The tool and research paper can be accessed at the following links:
+We now discuss an example of how to meet these specifications using another MSBWT creation tool called _ropebwt2_.  The tool and research paper can be accessed at the following links:
 * Tool - [https://github.com/lh3/ropebwt2](https://github.com/lh3/ropebwt2)
 * Paper - [Fast construction of FM-index for long sequence reads.](http://bioinformatics.oxfordjournals.org/content/early/2014/08/08/bioinformatics.btu541.short)
 
