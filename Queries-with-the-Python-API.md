@@ -23,7 +23,7 @@ Additionally, the reverse-complement string can be generated and queried with th
 
 ## Chaining Queries
 
-Without going into much detail, the MSBWT performs queries in reverse order.  In other words, if we wish to solve for k-mer 'ACT', the MSBWT will solve for 'T', then 'CT', and finally 'ACT'.  We expose this property of the MSBWT through another function.  This function returns a "range" in the MSBWT that can also be used to solve for k-mer counts in place of the previous method.
+Without going into much detail, the MSBWT performs queries in reverse order.  In other words, if we wish to search for k-mer 'ACT', the MSBWT will first search for 'T', then 'CT', and finally 'ACT'.  We expose this property of the MSBWT through another function.  This function returns a "range" in the MSBWT that can also be used to solve for k-mer counts in place of the previous method.
 
     tLow, tHigh = msbwt.findIndicesOfStr('T')
     ctLow, ctHigh = msbwt.findIndicesOfStr('C', (tLow, tHigh))
