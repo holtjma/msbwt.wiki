@@ -21,7 +21,7 @@ We now discuss an example of how to meet these specifications using another MSBW
 * Tool - [https://github.com/lh3/ropebwt2](https://github.com/lh3/ropebwt2)
 * Paper - [Fast construction of FM-index for long sequence reads.](http://bioinformatics.oxfordjournals.org/content/early/2014/08/08/bioinformatics.btu541.short)
 
-The tool has two main differences from the _msbwt_ package.  First, it's alphabet is ordered [$, A, C, G, **T**, **N**].  Second, it allows for different orderings of the '$' symbols as opposed to a single sort-based ordering.  Fortunately, both of these differences can be worked around with some basic piping.
+The tool has two main differences from the _msbwt_ package.  First, its alphabet is ordered [$, A, C, G, **T**, **N**].  Second, it allows for different orderings of the '$' symbols as opposed to a single sort-based ordering.  Fortunately, both of these differences can be worked around with some basic piping.
 
     gunzip -c reads.fq.gz | awk 'NR % 4 == 2' | sort | gzip > reads.sorted.txt.gz
     gunzip -c reads.sorted.txt.gz | tr NT TN | ropebwt2 -LR | tr NT TN | msbwt convert /path/to/output/msbwt
